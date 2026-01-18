@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Toko Online: Pengecekan Stok</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Cek Ketersediaan Stok Produk</h1>
+        <p>Masukkan ID Produk untuk mengecek statusnya.</p>
+
+        <!-- Input teks dengan event onkeyup -->
+        <input type="text" id="productIdInput" onkeyup="checkInputLength()" placeholder="Masukkan ID Produk (cth: A123)">
+        
+        <p id="lengthStatus">Panjang ID: 0 karakter</p>
+
+        <!-- Tombol dengan event onclick -->
+        <button onclick="checkStock()">Cek Stok</button>
+    </div>
+
+    <!-- Menghubungkan file JavaScript eksternal -->
+    <script src="script.js"></script>
+</body>
+</html>
